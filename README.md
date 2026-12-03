@@ -14,10 +14,10 @@ I study finance and build tools to explore questions from class and solve practi
 
 - **AI Orchestrator.** An experimental framework for coordinating multiple AI models across complex workflows, with an emphasis on task delegation, output verification, resource allocation, and computational cost efficiency. Initially focused on educational question generation, with broader applications in software development, financial research, and computationally intensive tasks. [Source code](https://github.com/albertkho528/ai-orchestrator)
 
-- **English Trainer.** An interactive language-learning platform combining spaced vocabulary review, British IPA, listening exercises, and educational arcade games. The project explores real-time multiplayer, secure authentication, responsive design, and cost-efficient serverless infrastructure. [Source code](https://github.com/albertkho528/english-trainer) · [Live application](https://english.albertkho.com)
+- **English Trainer.** An interactive language-learning platform combining spaced vocabulary review, British IPA, listening exercises, and educational arcade games. The project explores real-time multiplayer, secure authentication, responsive design, and cost-efficient serverless infrastructure. [Live application](https://english.albertkho.com)
 
-- **Chinese Trainer.** A Mandarin learning platform currently under development, with a focus on sourcing reliable educational data. Planned improvements include classroom management, student performance analytics, adaptive learning, and interactive multiplayer experiences. [Source code](https://github.com/albertkho528/chinese-trainer)
-
+- **Chinese Trainer.** A Mandarin learning platform currently under development, with a focus on sourcing reliable educational data. Planned improvements include classroom management, student performance analytics, adaptive learning, and interactive multiplayer experiences. [Live application](https://chinese.albertkho.com)
+  
 - **INTI Kepri.** I designed and built the front end of the association’s website, including its navigation and search-engine optimization. [Visit the site](https://intikepri.com)
 
 - **Waterstop.** I built a trilingual supplier website with interactive 3D product scenes and a WhatsApp enquiry flow. [Source code](https://github.com/albertkho528/waterstop-static) · [Visit the site](https://waterstop.id)
