@@ -28,3 +28,6 @@ I am exploring how AI-assisted development, open-source technologies, and cost-e
 
 [Personal website](https://albertkho.com) · [LinkedIn](https://www.linkedin.com/in/albert-kho-7a1915363/)
 
+## Profile maintenance
+
+[Contributing](CONTRIBUTING.md) · [Rights and licensing](LICENSE)
