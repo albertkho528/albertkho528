@@ -4,7 +4,7 @@ I study finance and build tools to explore questions from class and solve practi
 
 ## Research
 
-**Is a Daily Return a Coin Flip?** I test five assumptions behind that analogy. For Bitcoin, I look at the frequency of up days, the time between extreme moves, and the shape of the return distribution. For Chinese A-shares, I examine what daily price limits do to the distribution. [Research repository](https://github.com/albertkho528/return-distribution-tests)
+**Is a Bitcoin Up Day a Coin Flip?** I use Coin Metrics data from 2018–2025 to test whether Bitcoin is equally likely to rise or fall on days with nonzero returns. I also analyze streak lengths, monthly counts of extreme moves, and how well common distributions fit daily returns. [Research repository](https://github.com/albertkho528/return-distribution-tests) · [Analysis notebooks](https://github.com/albertkho528/return-distribution-tests/tree/main/notebooks)
 
 **Risk and Return Predictability in Bitcoin.** We tested momentum and volatility forecasts on 2024–2025 data after choosing the models on earlier years. The momentum forecast fell short of the historical mean. Exponential weighting improved the volatility forecast, but the volatility-targeted strategy still had a lower net Sharpe ratio than the fixed Bitcoin and Treasury-bill mix. [Notebooks](https://github.com/albertkho528/btc-risk-return-predictability) · [Interactive code explorer](https://btc-risk-return-predictability.vercel.app)
 
