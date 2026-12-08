@@ -18,5 +18,3 @@ I study finance and build tools to test ideas with data. My current focus is qua
 - **[English Trainer](https://english.albertkho.com)** and **[Chinese Trainer](https://chinese.albertkho.com):** Language-learning apps with vocabulary practice and arcade games, including British IPA listening in English Trainer and clue-free idiom boards in Chinese Trainer.
 - **[Waterstop](https://waterstop.id):** A trilingual waterproofing site for Batam, with an interactive product shelf and direct WhatsApp quote links. [Source](https://github.com/albertkho528/waterstop-static).
 - **[INTI Kepri](https://intikepri.com):** A front-end project for the association’s website, including navigation and on-page SEO.
-
-[Contributing](CONTRIBUTING.md) · [Rights and licensing](LICENSE)
